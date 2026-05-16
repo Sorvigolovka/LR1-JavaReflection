@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+out/
+
+# Compiled
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
